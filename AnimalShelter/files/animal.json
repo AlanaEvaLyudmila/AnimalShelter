@@ -1,0 +1,30 @@
+[
+  {
+    "ID": 0,
+    "TypeID": 0,
+    "Name": "Тузик",
+    "Health": 6,
+    "ImageID": 0
+  },
+  {
+    "ID": 1,
+    "TypeID": 0,
+    "Name": "Бобик",
+    "Health": 8,
+    "ImageID": 1
+  },
+  {
+    "ID": 2,
+    "TypeID": 1,
+    "Name": "Мурка",
+    "Health": 4,
+    "ImageID": 2
+  },
+  {
+    "ID": 3,
+    "TypeID": 2,
+    "Name": "Кеша",
+    "Health": 9,
+    "ImageID": 3
+  }
+]
